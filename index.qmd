@@ -7,7 +7,7 @@ page-layout: full
 
 ::: {.profile-side}
 
-![](profile.png){.profile-photo fig-alt="Terrence Roh"}
+![](profile_dec2026.png){.profile-photo fig-alt="Terrence Roh"}
 
 <div class="contact-links">
 <a href="mailto:troh@mit.edu" title="Email" aria-label="Email"><i class="bi bi-envelope"></i></a>
